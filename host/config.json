@@ -1,0 +1,6 @@
+{
+  "server_url": "http://localhost:5001",
+  "registration_key": "9988",
+  "heartbeat_interval": 30,
+  "event_check_interval": 10
+}

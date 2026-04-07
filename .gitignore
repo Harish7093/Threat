@@ -1,0 +1,93 @@
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment Files
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Node.js / Angular
+# =========================
+node_modules/
+dist/
+build/
+.angular/
+.cache/
+coverage/
+
+# =========================
+# Java / Spring Boot
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# =========================
+# Python / FastAPI
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+venv/
+.env/
+
+# =========================
+# IDE / Editors
+# =========================
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# =========================
+# Mac / Linux Temporary Files
+# =========================
+*.swp
+*.swo
+*~
+
+# =========================
+# Dependency directories
+# =========================
+vendor/
+packages/
+
+# =========================
+# Build Outputs
+# =========================
+out/
+release/
+debug/
+tmp/
+temp/
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.tmp
+*.cache
+*.pid
